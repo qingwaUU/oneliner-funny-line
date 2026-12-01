@@ -1,7 +1,11 @@
-// One-line joke: asking the phone for space, getting an ad for storage units.
+// Entry for "One Funny Line": phone offered storage units instead of space.
+// Writes the one-liner to /output/entry.txt for the judge.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-const ENTRY = `I told my phone I needed space, so it showed me an ad for storage units.`;
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, 'entry.txt'), ENTRY, 'utf8');
+
+const line =
+  'I told my phone I needed space, ' +
+  'so it showed me an ad for storage units.';
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, 'entry.txt'), line, 'utf8');
